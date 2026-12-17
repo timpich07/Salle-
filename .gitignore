@@ -1,0 +1,9 @@
+# Local databases and backups
+*.sqlite
+*.sqlite-*
+*.db
+
+# Local credentials
+.env
+.env.*
+!.env.example
